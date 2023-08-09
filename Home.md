@@ -16,3 +16,13 @@
 1. **Accurate Arrival Time: Providing real-time bus tracking and precise arrival time estimates helps users plan their journeys confidently and reduces waiting times.**
 2. **Efficient Commuting: Users can effectively manage their schedules by knowing exactly when the bus will arrive, enabling them to arrive at the stop on time.**
 1. **Reduced Wait Times: BusTracker's real-time information minimizes unnecessary waiting, enhancing the overall convenience of using public transportation.**
+
+***
+* ### Product
+**The final product will be a real-time bus tracking web application. Users will access the platform through their web browsers on devices such as desktops, laptops, tablets, and smartphones. The platform will offer an intuitive interface enabling users to view live bus locations on an interactive map, receive accurate arrival time estimates, set personalized notifications for delays and changes, save favorite routes and stops, and access additional service details. The user-friendly design will make real-time data easily accessible, enhancing users' daily commuting experience by providing them with control and reliability.**
+
+***
+* ### Business goal
+**To establish BusTracker as the leading and most trusted real-time bus tracking service in the city, providing unparalleled accuracy and convenience to public transportation users. This will be achieved by acquiring a substantial user base, fostering strong partnerships with local transportation authorities, and generating revenue through premium subscription plans, targeted advertising, and potentially offering white-label solutions to other cities interested in implementing similar systems.**
+
+***
