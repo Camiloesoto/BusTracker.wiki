@@ -4,7 +4,6 @@
 
 ***
 ## Deliveries
-* **Delivered 1**
 
 ## Vision:
 
