@@ -57,3 +57,30 @@ Major System Capabilities: BusTracker offers real-time bus tracking, providing u
 Conditions: The system's accuracy is contingent on the quality and reliability of the incoming GPS data from the buses. Accurate real-time traffic data is essential for precise arrival time estimates. The availability and stability of internet connectivity are crucial for delivering real-time updates and enabling user interactions. Furthermore, the system's performance is influenced by the compatibility of the application with various devices and browsers.
 
 Constraints: The accuracy of arrival time estimates is subject to potential disruptions caused by unexpected events, traffic incidents, or road closures. The system's capabilities are reliant on seamless communication with the GPS units installed on buses, and any technical issues with these units could affect data accuracy. Additionally, user experience may be impacted if the system's load exceeds its capacity during peak usage times. Data security and privacy constraints are paramount, ensuring that user information remains confidential and protected against potential breaches.
+
+1.3.3. User characteristics
+
+The users of BusTracker include daily commuters, students, tourists, elderly/disabled individuals, and those with varying technical expertise. The system should be accessible and user-friendly for all, accommodating different levels of familiarity with technology and addressing potential disabilities. It should also consider users with varying language preferences, device types, and frequency of usage.
+1.3.4. Limitations
+a) Regulatory Policies: The system must adhere to local transportation regulations and data privacy laws, potentially affecting the data collected and displayed.
+
+b) Hardware Limitations: The accuracy of real-time tracking depends on the GPS quality and connectivity, potentially leading to discrepancies in estimated arrival times.
+
+c) Interfaces to Other Applications: The system's integration with transportation databases or APIs might be subject to compatibility issues and data availability constraints.
+
+d) Parallel Operation: Concurrent usage during peak times may impact server load and slow down response times for users.
+
+e) Audit Functions: The system should log user interactions and data updates for auditing and troubleshooting purposes.
+
+f) Control Functions: Implementing control functions such as user authentication and data encryption is essential for maintaining data security and user privacy.
+
+g) Signal Handshake Protocols: If the system interfaces with external devices or APIs, signal handshake protocols need to be implemented to ensure accurate data exchange.
+
+h) Quality Requirements: The system must maintain reliability in providing accurate data, as inaccurate information could lead to missed connections and unreliable travel planning.
+
+i) Criticality of the Application: The accuracy of real-time data is critical for user satisfaction; any inaccuracies could lead to user frustration and decreased reliability.
+
+j) Safety and Security Considerations: Ensuring the security of user data and preventing unauthorized access are paramount to maintaining user trust.
+
+k) Physical/Mental Considerations: The interface should be designed to accommodate users with varying physical abilities and cognitive levels, adhering to accessibility guidelines.
+
