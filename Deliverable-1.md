@@ -285,7 +285,18 @@ convenient and reliable for the public.**
 * **BT-UR04 The system should provide the user with the ability to have a streamlined registration process, simplifying the creation of an account and verifying entered data.**
 
 * **BT-UR05 The system should provide the user with the ability to see cohesive visual consistency, including color schemes, typography, and layout.**
+
 ## 3.4. Performance requirements
+* **BG-PR01. Static Numerical Requirement - Concurrent Users: The bus tracker system should support a minimum of 10 users for the MVP concurrent users accessing real-time bus tracking and information services.**
+
+* **BG-PR02. Static Numerical Requirement - Stop Information: The system should be able to handle and display information for at least 50 bus stops on the map interface simultaneously.**
+
+* **BG-PR03. Static Numerical Requirement - Bus Routes: The system should accommodate a minimum of 3 distinct bus routes with associated schedules and stops.**
+
+* **BG-PR04. Dynamic Numerical Requirement - Real-time Bus Updates: The system should update and display real-time bus location information on the map interface within a maximum delay of 30 seconds.**
+
+* **BG-PR05. Dynamic Numerical Requirement - User Notifications: The system should be capable of sending push notifications to users' devices for route changes, delays, or other relevant updates, with a delivery time of under 5 seconds.**
+
 ## 3.5. Logical database requirements
 ## 3.6. Design constraints
 # 4. Video
