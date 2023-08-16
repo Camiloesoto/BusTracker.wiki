@@ -298,5 +298,14 @@ convenient and reliable for the public.**
 * **BG-PR05. Dynamic Numerical Requirement - User Notifications: The system should be capable of sending push notifications to users' devices for route changes, delays, or other relevant updates, with a delivery time of under 5 seconds.**
 
 ## 3.5. Logical database requirements
+* **BT-LDBR01 The system shall enforce referential integrity by establishing appropriate foreign key relationships between related tables in the database.**
+
+* **BT-LDBR02 The application shall maintain a log of database modifications, recording details such as timestamp, user, and the nature of the change.**
+
+* **BT-LDBR03 The system shall support indexing of frequently queried fields to optimize data retrieval performance.**
+
+* **BT-LDBR04 The application shall implement data validation rules to ensure that only accurate and consistent data is entered into the database.**
+
+* **BT-LDBR05 The system shall implement data encryption mechanisms to ensure the security and confidentiality of sensitive information stored within the database.**
 ## 3.6. Design constraints
 # 4. Video
