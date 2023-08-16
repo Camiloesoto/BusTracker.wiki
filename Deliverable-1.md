@@ -228,6 +228,26 @@ convenient and reliable for the public.**
 
 **l) End Messages: N/A.** 
 ## 3.2. Functions
+* **BT-FR01 If the user is not registered, the authentication system shall provide the user with the ability to sign up for a new profile on the platform, successfully saving the information to the database.**
+
+* **BT-FR02 If the user is registered, then the authentication system shall provide the user with the ability to sign in to the platform if and only if the credentials are valid, generating an authentication token and displaying the main page.**
+
+* **BT-FR03 If the user is registered and has forgotten the password, the authentication system shall provide the user with the ability to reset the password. An email will be sent to the user containing a link to the password reset screen. Additionally, a validation message shall be displayed once the password has been successfully reset.**
+
+* **BT-FR04 The integrated chat model system and interface shall provide the user with the ability to send a message in the chat interface, choosing the destination if and only if the place is supported by the app. Upon selecting the supported destination, the system shall initiate the trip, activate geolocation, and initialize the maps system.**
+
+* **BT-FR05 After the chat is initialized, the integrated chat model system and interface should have the capability to establish a connection with the Chat GPT API. This involves making both POST and GET requests to obtain parameterized responses. The system is expected to provide responses within a maximum duration of 2 seconds.**
+
+* **BT-FR06 If a trip is in progress, the integrated chat model system and interface should provide the user with the ability to cancel the trip by sending a cancel message in natural language. This action will halt the ongoing process and stop the trip information.**
+
+* **BT-FR07 If there is more than one route, then the system should be able to automatically choose the route with the minimum time to the destination from the available options, without requiring any user action. This will initiate the trip and display the relevant information.**
+**BT-FR08 As soon as the trip is initiated, the geolocation and maps system shall be able to retrieve the user's location from the mobile device's GPS, accurately indicating the user's position on the map interface. This functionality should be enabled if and only if the app has been granted access to the device's GPS, and the provided longitude and latitude coordinates are valid. The system shall display a blue dot on the map to represent the user's location, updating the position every 30 seconds.**
+**BT-FR09 As soon as the trip is initiated, the geolocation and maps system shall be able to retrieve the bus location from the bus integrated GPS, accurately indicating the bus position on the map interface. The system displays a bus icon on the map to represent the bus location, updating the position every 30 seconds.**
+**BT-FR10 As soon as the trip starts, the geolocation and maps system should be capable of highlighting the bus path by obtaining information from the routes database. This involves drawing the selected route on the map interface between the bus icon and the destination stop. The highlighted path should be updated every 30 seconds to reflect the bus movement.**
+**BT-FR11 After the trip starts, the system could have the capability to send notifications when the bus is 5 and 1 minute away, based on information obtained from the geolocation and maps system. These notifications should be delivered through the device's operating system, provided that the app has access to the device's GPS and valid longitude and latitude coordinates. It is essential that the notifications are displayed correctly.**
+**BT-FR12 If the user is logged in, the integrated chat model system and interface could offer the user the capability to save favorite destinations. This can be done by sending a message that includes the location to be saved. Subsequently, the interface will display the saved favorite locations.**
+**BT-FR13 As soon as the trip starts, the Geolocation and maps system should be able to obtain the bus's estimated time to the next stop and the destination stop from the GCP API. This information should be presented on the interface and updated every 30 seconds.**
+
 ## 3.3. Usability requirements
 ## 3.4. Performance requirements
 ## 3.5. Logical database requirements
