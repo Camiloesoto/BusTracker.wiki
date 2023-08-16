@@ -85,7 +85,7 @@ convenient and reliable for the public.**
 * **User survey results: User opinions about the usefulness and effectiveness of the system in improving their experience with public transport.**
 
 **b)**
-* **It is stated that 7 out of 10 car drivers would start using public transport if times are improved or delays are estimated according to Organización de Consumidores y Usuarios (OCU). (2018, 6 de noviembre). OCU denuncia retrasos y aglomeraciones en el transporte público de la mayoría de las ciudades. OCU. https://www.ocu.org/organizacion/prensa/notas-de-prensa/2018/transportes061118
+* **It is stated that 7 out of 10 car drivers would start using public transport if times are improved or delays are estimated according to Organización de Consumidores y Usuarios (OCU). (2018, 6 de noviembre). OCU denuncia retrasos y aglomeraciones en el transporte público de la mayoría de las ciudades. OCU. https://www.ocu.org/organizacion/prensa/notas-de-prensa/2018/transportes061118**
 * **Datos sobre la frecuencia de retrasos en el transporte público.**
 
 **c)**
