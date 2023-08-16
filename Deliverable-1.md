@@ -1,5 +1,5 @@
 # 1. Introduction
-**"Welcome to BusTracker – your ultimate solution for hassle-free public transportation. Our innovative web application revolutionizes your daily commute by providing real-time tracking of buses in your city. With BusTracker, you can bid farewell to uncertainty, as accurate arrival times and live bus locations empower you to plan your journeys with confidence.**
+**"Welcome to BusTracker" – your ultimate solution for hassle-free public transportation. Our innovative web application revolutionizes your daily commute by providing real-time tracking of buses in your city. With BusTracker, you can bid farewell to uncertainty, as accurate arrival times and live bus locations empower you to plan your journeys with confidence.**
 
 ## 1.1. Purpouse
 **The purpose of BusTracker is to enhance the public transportation experience by offering a reliable, real-time bus tracking solution. This software is being developed to address the common challenges faced by commuters, such as uncertainty about bus arrival times and inefficient planning. BusTracker aims to provide accurate and up-to-date information on bus locations and arrival times, enabling users to make informed decisions about their journeys. The software's primary goal is to improve the overall convenience, efficiency, and user satisfaction of using public transportation, ultimately making daily commutes smoother and more predictable.**
@@ -78,6 +78,27 @@ convenient and reliable for the public.**
 
 ## 1.4. Definitions
 # 2. References
+**a)
+* **Input format: Current time and user location.**
+* **Output format: Estimated time of arrival of public transport at the stop.**
+* **Description of cost analysis study: Evaluation of operating expenses and maintenance of the system.**
+* **User survey results: User opinions about the usefulness and effectiveness of the system in improving their experience with public transport.**
+
+**b) Información de respaldo o antecedentes que puedan ayudar a los lectores del SRS:**
+* **Se afirma que 7 de cada 10 coductores Organización de Consumidores y Usuarios (OCU). (2018, 6 de noviembre). OCU denuncia retrasos y aglomeraciones en el transporte público de la mayoría de las ciudades. OCU. https://www.ocu.org/organizacion/prensa/notas-de-prensa/2018/transportes061118**Datos sobre la frecuencia de retrasos en el transporte público.
+   - Estadísticas de usuarios afectados por la falta de información sobre la hora de llegada.
+   - Experiencias previas de usuarios que han perdido el transporte debido a la falta de información.
+
+c) Una descripción de los problemas a ser resueltos por el software:
+   - El software busca resolver la falta de información en tiempo real sobre la hora de llegada del transporte público a las paradas.
+   - Proporcionar a los usuarios una estimación precisa de cuándo llegará el próximo transporte para que puedan planificar sus viajes de manera más eficiente.
+
+d) Instrucciones especiales de empaque para el código y los medios para cumplir con los requisitos de seguridad, exportación, carga inicial u otros:
+   - El código debe estar empaquetado con documentación detallada sobre su funcionamiento y cómo se calculan las estimaciones de tiempo de llegada.
+   - Se deben implementar medidas de seguridad para proteger los datos de ubicación y los detalles de los usuarios.
+   - El sistema debe ser capaz de exportar informes de uso y estadísticas de manera segura.
+   - Las instrucciones de carga inicial deben garantizar que el software funcione de manera confiable desde el primer uso.
+
 # 3. Specific requirements
 ## 3.1. External interfaces
 
@@ -241,12 +262,18 @@ convenient and reliable for the public.**
 * **BT-FR06 If a trip is in progress, the integrated chat model system and interface should provide the user with the ability to cancel the trip by sending a cancel message in natural language. This action will halt the ongoing process and stop the trip information.**
 
 * **BT-FR07 If there is more than one route, then the system should be able to automatically choose the route with the minimum time to the destination from the available options, without requiring any user action. This will initiate the trip and display the relevant information.**
-**BT-FR08 As soon as the trip is initiated, the geolocation and maps system shall be able to retrieve the user's location from the mobile device's GPS, accurately indicating the user's position on the map interface. This functionality should be enabled if and only if the app has been granted access to the device's GPS, and the provided longitude and latitude coordinates are valid. The system shall display a blue dot on the map to represent the user's location, updating the position every 30 seconds.**
-**BT-FR09 As soon as the trip is initiated, the geolocation and maps system shall be able to retrieve the bus location from the bus integrated GPS, accurately indicating the bus position on the map interface. The system displays a bus icon on the map to represent the bus location, updating the position every 30 seconds.**
-**BT-FR10 As soon as the trip starts, the geolocation and maps system should be capable of highlighting the bus path by obtaining information from the routes database. This involves drawing the selected route on the map interface between the bus icon and the destination stop. The highlighted path should be updated every 30 seconds to reflect the bus movement.**
-**BT-FR11 After the trip starts, the system could have the capability to send notifications when the bus is 5 and 1 minute away, based on information obtained from the geolocation and maps system. These notifications should be delivered through the device's operating system, provided that the app has access to the device's GPS and valid longitude and latitude coordinates. It is essential that the notifications are displayed correctly.**
-**BT-FR12 If the user is logged in, the integrated chat model system and interface could offer the user the capability to save favorite destinations. This can be done by sending a message that includes the location to be saved. Subsequently, the interface will display the saved favorite locations.**
-**BT-FR13 As soon as the trip starts, the Geolocation and maps system should be able to obtain the bus's estimated time to the next stop and the destination stop from the GCP API. This information should be presented on the interface and updated every 30 seconds.**
+
+* **BT-FR08 As soon as the trip is initiated, the geolocation and maps system shall be able to retrieve the user's location from the mobile device's GPS, accurately indicating the user's position on the map interface. This functionality should be enabled if and only if the app has been granted access to the device's GPS, and the provided longitude and latitude coordinates are valid. The system shall display a blue dot on the map to represent the user's location, updating the position every 30 seconds.**
+
+* **BT-FR09 As soon as the trip is initiated, the geolocation and maps system shall be able to retrieve the bus location from the bus integrated GPS, accurately indicating the bus position on the map interface. The system displays a bus icon on the map to represent the bus location, updating the position every 30 seconds.**
+
+* **BT-FR10 As soon as the trip starts, the geolocation and maps system should be capable of highlighting the bus path by obtaining information from the routes database. This involves drawing the selected route on the map interface between the bus icon and the destination stop. The highlighted path should be updated every 30 seconds to reflect the bus movement.**
+
+* **BT-FR11 After the trip starts, the system could have the capability to send notifications when the bus is 5 and 1 minute away, based on information obtained from the geolocation and maps system. These notifications should be delivered through the device's operating system, provided that the app has access to the device's GPS and valid longitude and latitude coordinates. It is essential that the notifications are displayed correctly.**
+
+* **BT-FR12 If the user is logged in, the integrated chat model system and interface could offer the user the capability to save favorite destinations. This can be done by sending a message that includes the location to be saved. Subsequently, the interface will display the saved favorite locations.**
+
+* **BT-FR13 As soon as the trip starts, the Geolocation and maps system should be able to obtain the bus's estimated time to the next stop and the destination stop from the GCP API. This information should be presented on the interface and updated every 30 seconds.**
 
 ## 3.3. Usability requirements
 ## 3.4. Performance requirements
