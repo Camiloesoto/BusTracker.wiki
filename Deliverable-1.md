@@ -76,7 +76,6 @@ convenient and reliable for the public.**
 
 **k) Physical/Mental Considerations: The interface should be designed to accommodate users with varying physical abilities and cognitive levels, adhering to accessibility guidelines.**
 
-## 1.4. Definitions
 
 # 2. References
 **a)**
