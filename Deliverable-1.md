@@ -80,6 +80,153 @@ convenient and reliable for the public.**
 # 2. References
 # 3. Specific requirements
 ## 3.1. External interfaces
+
+### 3.1.1. 
+**a) Item: User Registration**
+
+**b) Purpose: Allow new users to create accounts and become registered users of the system.**
+
+**c) Source/Destination: User via the web interface.**
+
+**d) Valid Range: Valid user information and unique username.**  
+
+**e) Units of Measure: N/A**  
+
+**f) Timing: On user request.**  
+
+**g) Relationships: Connected to user profiles and personalized features.**  
+
+**h) Screen Formats: Registration form with fields (name, email, password, etc.).**  
+
+**i) Window Formats: Dedicated registration page.**  
+
+**j) Data Formats: Text (name, email, password, etc.).**  
+
+**k) Command Formats: User fills in registration form and submits.**  
+
+**l) End Messages: Confirmation of successful registration.**  
+
+### 3.1.2.
+**a) Item: User Sign-In**  
+
+**b) Purpose: Allow registered users to log into the system with their credentials.**  
+
+**c) Source/Destination: User via the web interface.**  
+
+**d) Valid Range: Valid user credentials.**  
+
+**e) Units of Measure: N/A**  
+
+**f) Timing: On user request.**  
+
+**g) Relationships: Connected to user profiles and personalized features.**  
+
+**h) Screen Formats: Username and password fields.**  
+
+**i) Window Formats: Dedicated sign in.**  
+
+**j) Data Formats: Text (username, password).**  
+
+**k) Command Formats: User enters username and password.**  
+
+**l) End Messages: Confirmation of successful sign-in.** 
+
+### 3.1.3. 
+
+**a) Item: Forgot password**  
+
+**b) Purpose: Allow users to reset their password if they have forgotten it.**  
+
+**c) Source/Destination: User via the web interface.**  
+
+**d) Valid Range: Registered user with a valid email address.**  
+
+**e) Units of Measure: N/A**  
+
+**f) Timing: On user request.**  
+
+**g) Relationships: Linked to user authentication and account management.**  
+
+**h) Screen Formats: "Forgot Password" link/button on the login screen.**  
+
+**i) Window Formats: Login screen with password reset option pop up.**  
+
+**j) Data Formats: Text (user's email address or username).**  
+
+**k) Command Formats: User clicks "Forgot Password" and enters email/username. l) End Messages: Confirmation of password reset email sent.** 
+
+### 3.1.4 
+**a) Item: Password Reset Page** 
+
+**b) Purpose: Allow users to enter a new password and confirm it.**  
+
+**c) Source/Destination: User via the web interface.**  
+
+**d) Valid Range: Valid password reset token, new password that meets security requirements.**  
+
+**e) Units of Measure: N/A**  
+
+**f) Timing: On user request (clicking the link in the password reset email).** 
+
+**g) Relationships: Linked to password reset token validation and password update. h) Screen Formats: Password reset form.**  
+
+**i) Window Formats: Dedicated password reset page.**  
+
+**j) Data Formats: Text (new password and confirmation).**  
+
+**k) Command Formats: User enters new password and clicks "Reset."**  
+
+**l) End Messages: Confirmation of successful password reset.** 
+
+### 3.1.5 
+**a) Item: Main page and Destination Selection** 
+
+**b) Purpose: Allow users to tell the system their desired bus route destination.**  
+
+**c) Source/Destination: User through the chat interface.**  
+
+**d) Valid Range: Any valid destination served by the bus system.**  
+
+**e) Units of Measure: N/A**  
+
+**f) Timing: When the user provides the destination input.** 
+
+**g) Relationships: Connected to route selection and map display.**  
+
+**h) Screen Formats: Chat conversation in the interface.**  
+
+**i) Window Formats: Integrated chat window.**  
+
+**j) Data Formats: Natural language text (e.g., "I want to go to [destination].").**  
+
+**k) Command Formats: User types or speaks the destination.**  
+
+**l) End Messages: Confirmation of recognized destination.** 
+
+3.1.6 
+**a) Item: Bus Route Information and Map Display**  
+
+**b) Purpose: Provide users with comprehensive information about available bus routes, real-time bus locations, trip details, and map display.** 
+
+**c) Source/Destination: System database for bus route information and trip data, GPS data from buses for real-time location, map data provider for map display.**  
+
+**d) Valid Range: Available bus routes, stops, schedules, and geographic area covered by the service.**  
+
+**e) Units of Measure: Latitude and Longitude, Time.**  
+
+**f) Timing: On user interaction or request.**  
+
+**g) Relationships: Linked to user navigation, route selection, and map display.**  
+
+**h) Screen Formats: Sections for route and stop information, real-time bus location on the map, and trip details.**  
+
+**i) Window Formats: Single interface window divided into sections.**  
+
+**j) Data Formats: Textual information (route names, stop names), map display (Highlighted path and bus location).**  
+
+**k) Command Formats: N/A** 
+
+**l) End Messages: N/A.** 
 ## 3.2. Functions
 ## 3.3. Usability requirements
 ## 3.4. Performance requirements
