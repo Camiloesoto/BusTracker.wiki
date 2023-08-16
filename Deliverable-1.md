@@ -1,7 +1,7 @@
 # 1. Introduction
 **"Welcome to BusTracker" – your ultimate solution for hassle-free public transportation. Our innovative web application revolutionizes your daily commute by providing real-time tracking of buses in your city. With BusTracker, you can bid farewell to uncertainty, as accurate arrival times and live bus locations empower you to plan your journeys with confidence.**
 
-## 1.1. Purpouse
+## 1.1. Purpose
 **The purpose of BusTracker is to enhance the public transportation experience by offering a reliable, real-time bus tracking solution. This software is being developed to address the common challenges faced by commuters, such as uncertainty about bus arrival times and inefficient planning. BusTracker aims to provide accurate and up-to-date information on bus locations and arrival times, enabling users to make informed decisions about their journeys. The software's primary goal is to improve the overall convenience, efficiency, and user satisfaction of using public transportation, ultimately making daily commutes smoother and more predictable.**
 
 ## 1.2. Scope
@@ -44,7 +44,7 @@ convenient and reliable for the public.**
 **h) Site Adaptation Requirements: The application should be adaptable to different cities' transportation systems and may require customization for local routes and stops.**
 
 
-### 1.3.2. Product funcions
+### 1.3.2. Product functions
 **Major System Capabilities: BusTracker offers real-time bus tracking, providing users with live bus locations displayed on an interactive map. The system calculates accurate estimated arrival times at specific stops using live GPS data and historical performance metrics. Users can set up personalized notifications for delays and route changes, enhancing their ability to plan their journeys effectively. The application's user-friendly interface allows for route searches, favorite route and stop management, and accessing additional bus information.**
 
 **Conditions: The system's accuracy is contingent on the quality and reliability of the incoming GPS data from the buses. Accurate real-time traffic data is essential for precise arrival time estimates. The availability and stability of internet connectivity are crucial for delivering real-time updates and enabling user interactions. Furthermore, the system's performance is influenced by the compatibility of the application with various devices and browsers.**
@@ -77,27 +77,27 @@ convenient and reliable for the public.**
 **k) Physical/Mental Considerations: The interface should be designed to accommodate users with varying physical abilities and cognitive levels, adhering to accessibility guidelines.**
 
 ## 1.4. Definitions
+
 # 2. References
-**a)
+**a)**
 * **Input format: Current time and user location.**
 * **Output format: Estimated time of arrival of public transport at the stop.**
 * **Description of cost analysis study: Evaluation of operating expenses and maintenance of the system.**
 * **User survey results: User opinions about the usefulness and effectiveness of the system in improving their experience with public transport.**
 
-**b) Información de respaldo o antecedentes que puedan ayudar a los lectores del SRS:**
-* **Se afirma que 7 de cada 10 coductores Organización de Consumidores y Usuarios (OCU). (2018, 6 de noviembre). OCU denuncia retrasos y aglomeraciones en el transporte público de la mayoría de las ciudades. OCU. https://www.ocu.org/organizacion/prensa/notas-de-prensa/2018/transportes061118**Datos sobre la frecuencia de retrasos en el transporte público.
-   - Estadísticas de usuarios afectados por la falta de información sobre la hora de llegada.
-   - Experiencias previas de usuarios que han perdido el transporte debido a la falta de información.
+**b)**
+* **It is stated that 7 out of 10 car drivers would start using public transport if times are improved or delays are estimated according to Organización de Consumidores y Usuarios (OCU). (2018, 6 de noviembre). OCU denuncia retrasos y aglomeraciones en el transporte público de la mayoría de las ciudades. OCU. https://www.ocu.org/organizacion/prensa/notas-de-prensa/2018/transportes061118
+* **Datos sobre la frecuencia de retrasos en el transporte público.**
 
-c) Una descripción de los problemas a ser resueltos por el software:
-   - El software busca resolver la falta de información en tiempo real sobre la hora de llegada del transporte público a las paradas.
-   - Proporcionar a los usuarios una estimación precisa de cuándo llegará el próximo transporte para que puedan planificar sus viajes de manera más eficiente.
+**c)**
+* **The software seeks to solve the lack of information in real time about the arrival time of public transport at the stops.**
+* **Provide users with an accurate estimate of when the next transport will arrive so that they can plan their trips more efficiently.**
 
-d) Instrucciones especiales de empaque para el código y los medios para cumplir con los requisitos de seguridad, exportación, carga inicial u otros:
-   - El código debe estar empaquetado con documentación detallada sobre su funcionamiento y cómo se calculan las estimaciones de tiempo de llegada.
-   - Se deben implementar medidas de seguridad para proteger los datos de ubicación y los detalles de los usuarios.
-   - El sistema debe ser capaz de exportar informes de uso y estadísticas de manera segura.
-   - Las instrucciones de carga inicial deben garantizar que el software funcione de manera confiable desde el primer uso.
+**d)**
+* **The code should be packaged with detailed documentation on how it works and how time-of-arrival estimates are calculated.**
+* **Security measures must be implemented to protect location data and user details.**
+* **The system must be able to export usage reports and statistics in a secure manner.**
+* **The initial loading instructions must ensure that the software works reliably from the first use.**
 
 # 3. Specific requirements
 ## 3.1. External interfaces
@@ -276,6 +276,15 @@ d) Instrucciones especiales de empaque para el código y los medios para cumplir
 * **BT-FR13 As soon as the trip starts, the Geolocation and maps system should be able to obtain the bus's estimated time to the next stop and the destination stop from the GCP API. This information should be presented on the interface and updated every 30 seconds.**
 
 ## 3.3. Usability requirements
+* **BT-UR01 After a user action is completed, the system should be able to provide visual feedback to the user, conveying descriptive information about the system's activity, all within 1 second.**
+
+* **BT-UR02 After a user sends a message, the integrated chat model system and interface should be able to generate a response to the user, showing messages in short answers, within 2 seconds.**
+
+* **BT-UR03 The system should be able to be responsive, adjusting the interface to fit any screen size, while ensuring that the functionality remains operational.**
+
+* **BT-UR04 The system should provide the user with the ability to have a streamlined registration process, simplifying the creation of an account and verifying entered data.**
+
+* **BT-UR05 The system should provide the user with the ability to see cohesive visual consistency, including color schemes, typography, and layout.**
 ## 3.4. Performance requirements
 ## 3.5. Logical database requirements
 ## 3.6. Design constraints
