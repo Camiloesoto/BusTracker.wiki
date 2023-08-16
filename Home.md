@@ -4,7 +4,7 @@
 
 ***
 ## Deliveries
-* **[Deliverable 1](https://github.com/Camiloesoto/busTracker/wiki/Delivered-1)**
+* **[Deliverable 1](https://github.com/Camiloesoto/busTracker/wiki/Deliverable-1)**
 
 ## Vision:
 
