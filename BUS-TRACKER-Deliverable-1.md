@@ -116,7 +116,7 @@ convenient and reliable for the public.**
 
 **b)**
 * **It is stated that 7 out of 10 car drivers would start using public transport if times are improved or delays are estimated according to Organización de Consumidores y Usuarios (OCU). (2018, 6 de noviembre). OCU denuncia retrasos y aglomeraciones en el transporte público de la mayoría de las ciudades. OCU. https://www.ocu.org/organizacion/prensa/notas-de-prensa/2018/transportes061118**
-* **Datos sobre la frecuencia de retrasos en el transporte público.**
+* **The 91.2% of the people surveyed have been affected by bus delays.**
 
 **c)**
 * **The software seeks to solve the lack of information in real time about the arrival time of public transport at the stops.**
