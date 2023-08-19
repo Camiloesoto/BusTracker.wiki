@@ -337,10 +337,12 @@ convenient and reliable for the public.**
 * **BT-LDBR04 The application shall implement data validation rules to ensure that only accurate and consistent data is entered into the database.**
 
 * **BT-LDBR05 The system shall implement data encryption mechanisms to ensure the security and confidentiality of sensitive information stored within the database.**
+
 ## 3.6. Design constraints
-design constraints include the need for integration with bus GPS hardware, compliance with data privacy regulations, creating an accessible interface, working with limited real-time data availability, adhering to project timelines, and utilizing available technological resources. These limitations will impact how we design and develop the solution.
+**Design constraints include the need for integration with bus GPS hardware, compliance with data privacy regulations, creating an accessible interface, working with limited real-time data availability, adhering to project timelines, and utilizing available technological resources. These limitations will impact how we design and develop the solution.**
 
 # 4. Video
 **https://youtu.be/QbWLjdwKS4k**
+
 # 5. Project management
 **https://eafit.sharepoint.com/:x:/s/Section_ST0251_7116_2366-Equipo3/EbaZDetCeKtCvxwPDUeWyOgBWApExKMP33CH2sVpBOVFCA?e=J1Sf4e**
