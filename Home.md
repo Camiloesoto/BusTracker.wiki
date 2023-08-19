@@ -3,7 +3,7 @@
  **This project is a product that will make it easier for people to take public transportation since it will calculate the time it passes and thus do not miss the bus. It is a project for the Integrator Project 1 course at EAFIT University and is divided into 4 deliverables.**
 
 ***
-## Deliveries
+## Deliverables
 * **[Deliverable 1](https://github.com/Camiloesoto/busTracker/wiki/BUS-TRACKER-Deliverable-1)**
 
 ## Vision:
