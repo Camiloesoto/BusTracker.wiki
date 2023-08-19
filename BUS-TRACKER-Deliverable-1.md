@@ -339,5 +339,6 @@ convenient and reliable for the public.**
 * **BT-LDBR05 The system shall implement data encryption mechanisms to ensure the security and confidentiality of sensitive information stored within the database.**
 ## 3.6. Design constraints
 # 4. Video
+**https://youtu.be/QbWLjdwKS4k**
 # 5. Project management
 **https://eafit.sharepoint.com/:x:/s/Section_ST0251_7116_2366-Equipo3/EbaZDetCeKtCvxwPDUeWyOgBWApExKMP33CH2sVpBOVFCA?e=J1Sf4e**
