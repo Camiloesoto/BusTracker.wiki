@@ -76,6 +76,36 @@ convenient and reliable for the public.**
 
 **k) Physical/Mental Considerations: The interface should be designed to accommodate users with varying physical abilities and cognitive levels, adhering to accessibility guidelines.**
 
+## 1.4. Definitions
+**Acronyms and Abbreviations:**
+
+* **API: Application Programming Interface**
+* **GPS: Global Positioning System**
+* **MVP: Minimum Viable Product**
+* **SRS: Software Requirements Specification**
+* **N/A: Not Applicable**
+
+**Definitions of Technical Concepts:**
+
+* **Authentication: Verification of user identity to access the system.**
+* **Geolocation: Precise determination of geographic location using GPS or other methods.**
+* **Public Transportation API: Tool for applications to interact with transportation data and services.**
+* **Push Notification: Instant message to inform users about updates.**
+* **User Interface (UI): Visual part of the application for user interaction.**
+* **GCP API: Google Cloud Platform API, for cloud resources.**
+* **Authentication Token: Code to verify identity and ensure secure access.**
+* **Latitude and Longitude Coordinates: Numeric geographic position.**
+* **Real-Time Response: Instantly updated information.**
+* **Relational Database: System to store and query data.**
+* **Bus Route: Path of stops a bus follows.**
+* **Data Encryption: Coding for security and confidentiality.**
+* **Data Security: Measures to protect user information.**
+* **Delay Notification: Alert about transportation delay.**
+* **Real-Time Information: Instantly updated data.**
+* **Database: Organized information storage.**
+* **GPT Chat API: Interaction with GPT language model.**
+* **Map Interface: Visual representation of locations.**
+* **Natural Language Message: Text as if spoken by a person.**
 
 # 2. References
 **a)**
