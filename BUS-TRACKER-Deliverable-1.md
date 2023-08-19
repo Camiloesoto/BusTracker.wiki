@@ -117,12 +117,11 @@ convenient and reliable for the public.**
 **b)**
 * **It is stated that 7 out of 10 car drivers would start using public transport if times are improved or delays are estimated according to Organización de Consumidores y Usuarios (OCU). (2018, 6 de noviembre). OCU denuncia retrasos y aglomeraciones en el transporte público de la mayoría de las ciudades. OCU. https://www.ocu.org/organizacion/prensa/notas-de-prensa/2018/transportes061118**
 * **The 91.2% of the people surveyed have been affected by bus delays.**
+![MicrosoftTeams-image (6)](https://github.com/Camiloesoto/busTracker/assets/100038164/c295ebea-8a92-429b-a45e-53a351972dce)
 
 **c)**
 * **The software seeks to solve the lack of information in real time about the arrival time of public transport at the stops.**
-* **Provide users with an accurate estimate of when the 
-![MicrosoftTeams-image (6)](https://github.com/Camiloesoto/busTracker/assets/100038164/c295ebea-8a92-429b-a45e-53a351972dce)
-next transport will arrive so that they can plan their trips more efficiently.**
+* **Provide users with an accurate estimate of when the next transport will arrive so that they can plan their trips more efficiently.**
 
 **d)**
 * **The code should be packaged with detailed documentation on how it works and how time-of-arrival estimates are calculated.**
