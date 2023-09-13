@@ -14,15 +14,11 @@
 
 # 2. Mockups
 
-[Represent graphically (at wireframe or mockup level) each of the views or windows of the solution, keeping in mind that the graphs should answer the following questions:
+![WhatsApp Image 2023-09-13 at 12 53 56 AM](https://github.com/Camiloesoto/busTracker/assets/100038164/6b55239e-88a9-47ac-ad4f-cec2058b921a)
 
-1. What? The main content groups.
+![WhatsApp Image 2023-09-13 at 12 54 27 AM](https://github.com/Camiloesoto/busTracker/assets/100038164/66a581ce-23b8-44da-98a6-fc0aebb6f48c)
 
-2. Where? The structure of the information.
-
-3. How? The basic description and visualization of the user-interface interaction.
-
-Guidelines and examples: https://www.mockplus.com/blog/post/wireframe-mockup-prototype-selection-of-prototyping-tools https://brainhub.eu/blog/difference-between-wireframe-mockup-prototype/]
+![WhatsApp Image 2023-09-13 at 12 48 07 AM](https://github.com/Camiloesoto/busTracker/assets/100038164/8af767e8-d50e-414f-9922-3addc0bbe953)
 
 3. Repository
 
