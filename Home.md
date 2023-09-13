@@ -6,6 +6,7 @@
 ## Deliverables
 * **[Deliverable 1](https://github.com/Camiloesoto/busTracker/wiki/BUS-TRACKER-Deliverable-1)**
 
+* **[Deliverable 2](https://github.com/Camiloesoto/busTracker/wiki/BUS-TRACKER-Deliverable-2)**
 ## Vision:
 
 ***
