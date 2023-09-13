@@ -10,11 +10,9 @@
 
 ## 1.3. Data Model
 
-[Make a Relational Database Model (RDS) as a refined version of the domain model. This diagram should be designed using GenMyModel and adhere to the graphical notation rules for RDSs.
+![DatabaseDiagram](https://github.com/Camiloesoto/busTracker/assets/100038164/850dd8ad-8016-447e-809d-350a438de7ac)
 
-Guidelines and examples: https://www.youtube.com/watch?v=6ey2CXVXpJ0&t=12s]
-
-2. Mockups
+# 2. Mockups
 
 [Represent graphically (at wireframe or mockup level) each of the views or windows of the solution, keeping in mind that the graphs should answer the following questions:
 
