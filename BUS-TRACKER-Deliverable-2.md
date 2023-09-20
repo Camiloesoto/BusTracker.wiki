@@ -20,4 +20,6 @@
 
 ![WhatsApp Image 2023-09-13 at 12 48 07 AM](https://github.com/Camiloesoto/busTracker/assets/100038164/8af767e8-d50e-414f-9922-3addc0bbe953)
 
+# 3. [Weekly](https://github.com/Camiloesoto/busTracker/wiki/Weekly)
+
 # 4. Video
