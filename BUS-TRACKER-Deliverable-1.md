@@ -346,3 +346,6 @@ convenient and reliable for the public.**
 
 # 5. Project management
 **https://eafit.sharepoint.com/:x:/s/Section_ST0251_7116_2366-Equipo3/EbaZDetCeKtCvxwPDUeWyOgBWApExKMP33CH2sVpBOVFCA?e=J1Sf4e**
+
+# 6. Weekly
+**https://github.com/Camiloesoto/busTracker/wiki/Weekly**
