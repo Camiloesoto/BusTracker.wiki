@@ -10,8 +10,8 @@
 ![DatabaseDiagram](https://github.com/Camiloesoto/busTracker/assets/100038164/850dd8ad-8016-447e-809d-350a438de7ac)
 
 # **2. Corporate Image**
+![Imagen1](https://github.com/Camiloesoto/busTracker/assets/100038164/213fc8ce-2627-4e6a-8d6f-29a72728328a)
 
-[Present the elements that determine the identity of your brand (project). Submit the Logo (it can be an isotype, logotype, logo, etc.), the Slogan, and screenshots of the main interfaces of the product in which it is evident that the elements of your brand identity are already integrated].
 
 # 3. Repository
 
