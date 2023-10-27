@@ -20,18 +20,4 @@
 # 4. Video
 
 
-5. Project Management
-
-5.1. Backlog
-
-[Requirements in the requested structure and with acceptance criteria, updated status, tasks and responsible individuals.]
-
-5.2. Weekly Meetings
-
-[Record weekly meetings (each student should answer: What did you do last week? What are you going to do this week? Are there any obstacles in the way?). Meetings with the Product Owner must be recorded. Follow-up activities with project managers should be participated in and recorded].
-
-4.3. Retrospective
-
-[Record Sprint Restrospective after the Sprint Review. Answer the questions: What should we continue to
-
-do (best practices)? What should we start doing (process improvements)? What should we stop doing (process problems and bottlenecks)?].
+# 5. Project Management
