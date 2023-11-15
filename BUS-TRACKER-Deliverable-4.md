@@ -800,17 +800,7 @@ implementation
 5. Future work
 [Indicate what additional functionalities could be included in the future in the proposed solution.]
 6. Repository
-Universidad EAFIT
-Ingeniería de Sistemas
-Proyecto Integrador 1
-Universidad EAFIT Página 4 / 5
-[In GitHub or AzureDevOps should be the repository with the commits of each of the members. 
-In addition, each commit must have descriptive and clear comments (indicating which 
-requirement is being developed).
-In the README file indicate:
-- The libraries that must be installed before running the program. The commands (with their 
-respective parameters, if required) to install the libraries.
-- The commands (with their respective parameters, if required) to run the program.]
+[Repository](https://github.com/Camiloesoto/busTracker)
 7. Video
 Add the link to the video, ensuring access (YouTube, Vimeo).
 All members must appear at some point in the video.
@@ -826,8 +816,7 @@ Video structure:
 4. Evidence of the Product Owner's and/or potential users' perceptions [00:01:00 minutes].
 8. Project Management
 8.1. Backlog
-[Requirements in the requested structure and with acceptance criteria, updated status, tasks and 
-responsible individuals.] 
+
 8.2. Weekly Meetings
 [Record weekly meetings (each student should answer: What did you do last week? What are you going to do this 
 Universidad EAFIT
