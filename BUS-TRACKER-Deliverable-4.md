@@ -814,9 +814,9 @@ Video structure:
 3. Evidence of the application's operation, highlighting the most important functionalities
 [00:03:00 minutes].
 4. Evidence of the Product Owner's and/or potential users' perceptions [00:01:00 minutes].
-8. Project Management
-8.1. Backlog
-
+# 8. Project Management
+## 8.1. Backlog
+[Backlog](https://github.com/users/Camiloesoto/projects/1/views/1)
 8.2. Weekly Meetings
 [Record weekly meetings (each student should answer: What did you do last week? What are you going to do this 
 Universidad EAFIT
