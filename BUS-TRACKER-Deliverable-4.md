@@ -789,17 +789,22 @@ CASE tool and respect the rules of graphical notation of UML class diagrams.]
 
 ## 3.4. Deployment View
 ![Publicación1](https://github.com/Camiloesoto/busTracker/assets/100038164/68f45b8f-672f-4a5d-8ad7-8308382df7e3)
-4. Usability analysis
+
+# 4. Usability analysis
+
 [Perform a usability analysis of the solution. Capture information of users interacting with the solution 
 and fill in the following table.]
 Comment / Observation Possible improvement action Improvement 
 implementation
 (Yes / No)
-5. Future work
+
+# 5. Future work
 [Indicate what additional functionalities could be included in the future in the proposed solution.]
-6. Repository
+
+# 6. Repository
 [Repository](https://github.com/Camiloesoto/busTracker)
-7. Video
+
+# 7. Video
 Add the link to the video, ensuring access (YouTube, Vimeo).
 All members must appear at some point in the video.
 Length of the video: Between 00:04:00 and 00:05:00 minutes.
@@ -815,7 +820,7 @@ Video structure:
 # 8. Project Management
 ## 8.1. Backlog
 [Backlog](https://github.com/users/Camiloesoto/projects/1/views/1)
-8.2. Weekly Meetings
+## 8.2. Weekly Meetings
 [Record weekly meetings (each student should answer: What did you do last week? What are you going to do this 
 Universidad EAFIT
 Ingeniería de Sistemas
@@ -823,7 +828,7 @@ Proyecto Integrador 1
 Universidad EAFIT Página 5 / 5
 week? Are there any obstacles in the way?). Meetings with the Product Owner must be recorded. Follow-up 
 activities with project managers should be participated in and recorded].
-8.3. Retrospective
+## 8.3. Retrospective
 [Record Sprint Restrospective after the Sprint Review. Answer the questions: What should we continue to do (best 
 practices)? What should we start doing (process improvements)? What should we stop doing (process problems and 
 bottlenecks)?]
