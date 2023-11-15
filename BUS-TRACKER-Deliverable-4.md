@@ -1,4 +1,5 @@
-1. Project requirements
+# 1. Project requirements
+
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
@@ -769,24 +770,26 @@ Universidad EAFIT Página 2 / 5
 3. Problem it solves
 4. Description of the product
 5. Innovation, Differentiators, Product Benefits
-3. System design
-3.1.Logic View
+# 3. System design
+
+## 3.1.Logic View
+
 [Make a Class Diagram. It may contain some elements related to its implementation, such as 
 interfaces. It must present properties with their corresponding type and the operations performed 
 by the classes. Classes must be located in the respective layer, according to the selected 
 architecture pattern and the type of application to be developed. This diagram must be made in a 
 CASE tool and respect the rules of graphical notation of UML class diagrams.]
-3.2.Data Model
-[Present the Data Model of your product. A data model shows the logical structure of the data, 
-including the relationships between them, how they are stored and how they are accessed. All this 
-corresponds to the management of information in a permanent way (persistence). It is suggested 
-to make a standardized relational model. Accompany the model with a data dictionary in which 
-all elements of the data model are listed and briefly described].
-3.3. Implementation View 
+
+##3.2.Data Model
+**![DatabaseDiagram](https://github.com/Camiloesoto/busTracker/assets/100038164/850dd8ad-8016-447e-809d-350a438de7ac)**
+
+## 3.3. Implementation View 
+
 [Make a Component Diagram representing the software modules and their dependency 
 relationships. The diagram must represent all the methods of the class diagram. This diagram 
 must be made in a CASE tool and respect the rules of the graphical notation of UML.]
-3.4. Deployment View
+
+## 3.4. Deployment View
 Universidad EAFIT
 Ingeniería de Sistemas
 Proyecto Integrador 1
