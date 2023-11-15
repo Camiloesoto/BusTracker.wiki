@@ -790,6 +790,7 @@ CASE tool and respect the rules of graphical notation of UML class diagrams.]
 ## 3.4. Deployment View
 ![Publicación1](https://github.com/Camiloesoto/busTracker/assets/100038164/68f45b8f-672f-4a5d-8ad7-8308382df7e3)
 
+
 # 4. Usability analysis
 
 [Perform a usability analysis of the solution. Capture information of users interacting with the solution 
