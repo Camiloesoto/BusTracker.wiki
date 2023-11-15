@@ -785,9 +785,7 @@ CASE tool and respect the rules of graphical notation of UML class diagrams.]
 
 ## 3.3. Implementation View 
 
-[Make a Component Diagram representing the software modules and their dependency 
-relationships. The diagram must represent all the methods of the class diagram. This diagram 
-must be made in a CASE tool and respect the rules of the graphical notation of UML.]
+![class-diagram](https://github.com/Camiloesoto/busTracker/assets/100038164/4a316f4b-6607-40a8-ba7f-cf2a0983d290)
 
 ## 3.4. Deployment View
 ![Publicación1](https://github.com/Camiloesoto/busTracker/assets/100038164/68f45b8f-672f-4a5d-8ad7-8308382df7e3)
