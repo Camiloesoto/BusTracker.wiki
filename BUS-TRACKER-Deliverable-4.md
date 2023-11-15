@@ -780,7 +780,7 @@ by the classes. Classes must be located in the respective layer, according to th
 architecture pattern and the type of application to be developed. This diagram must be made in a 
 CASE tool and respect the rules of graphical notation of UML class diagrams.]
 
-##3.2.Data Model
+## 3.2.Data Model
 **![DatabaseDiagram](https://github.com/Camiloesoto/busTracker/assets/100038164/850dd8ad-8016-447e-809d-350a438de7ac)**
 
 ## 3.3. Implementation View 
@@ -790,15 +790,7 @@ relationships. The diagram must represent all the methods of the class diagram. 
 must be made in a CASE tool and respect the rules of the graphical notation of UML.]
 
 ## 3.4. Deployment View
-Universidad EAFIT
-Ingeniería de Sistemas
-Proyecto Integrador 1
-Universidad EAFIT Página 3 / 5
-[Make a Deployment Diagram illustrating how the different elements of the system (physical 
-product, software, hardware, networks) are integrated to provide the required functionality. The 
-diagram should show the selected architecture. Include the technologies to be used, including 
-names and, if applicable, versions of those technologies. This diagram must be made in a CASE 
-tool and respect the rules of the graphical notation of UML.]
+![Publicación1](https://github.com/Camiloesoto/busTracker/assets/100038164/68f45b8f-672f-4a5d-8ad7-8308382df7e3)
 4. Usability analysis
 [Perform a usability analysis of the solution. Capture information of users interacting with the solution 
 and fill in the following table.]
