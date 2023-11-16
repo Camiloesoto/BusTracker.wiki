@@ -759,18 +759,10 @@ BT-FR13 | As soon as the trip starts, the Geolocation and maps   system should b
 
 </html>
 
-2. Poster
-Make an Infographic of the Product/Service, which should contain the following parts:
-Universidad EAFIT
-Ingeniería de Sistemas
-Proyecto Integrador 1
-Universidad EAFIT Página 2 / 5
-1. Product Name
-2. Authors + University
-3. Problem it solves
-4. Description of the product
-5. Innovation, Differentiators, Product Benefits
-# 3. System design
+# 2. Poster
+![MicrosoftTeams-image (8)](https://github.com/Camiloesoto/BusTracker/assets/100038164/3dddc020-9edf-49a1-99bb-a7eb8b59f64f)
+
+
 
 ## 3.1.Logic View
 
