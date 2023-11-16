@@ -760,8 +760,8 @@ BT-FR13 | As soon as the trip starts, the Geolocation and maps   system should b
 </html>
 
 # 2. Poster
-![MicrosoftTeams-image (8)](https://github.com/Camiloesoto/BusTracker/assets/100038164/3dddc020-9edf-49a1-99bb-a7eb8b59f64f)
 
+![BUSTRACKER 1](https://github.com/Camiloesoto/BusTracker/assets/100038164/c33a8c50-8792-4996-8c94-0f7600f2ea4c)
 
 
 ## 3.1.Logic View
