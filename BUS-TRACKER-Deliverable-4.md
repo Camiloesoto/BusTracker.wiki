@@ -766,11 +766,8 @@ BT-FR13 | As soon as the trip starts, the Geolocation and maps   system should b
 
 ## 3.1.Logic View
 
-[Make a Class Diagram. It may contain some elements related to its implementation, such as 
-interfaces. It must present properties with their corresponding type and the operations performed 
-by the classes. Classes must be located in the respective layer, according to the selected 
-architecture pattern and the type of application to be developed. This diagram must be made in a 
-CASE tool and respect the rules of graphical notation of UML class diagrams.]
+![Captura de pantalla 2023-11-20 144414](https://github.com/Camiloesoto/BusTracker/assets/100038164/bc473e45-af1a-4354-8f1c-084f2235fbad)
+
 
 ## 3.2.Data Model
 **![DatabaseDiagram](https://github.com/Camiloesoto/busTracker/assets/100038164/850dd8ad-8016-447e-809d-350a438de7ac)**
